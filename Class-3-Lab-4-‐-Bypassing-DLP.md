@@ -44,7 +44,7 @@
 
 ## Step 9
 
-* Browse to the OpenDLP interface at [https://<OpenDLP IP>/OpenDLP/index.html](https://<OpenDLP IP>/OpenDLP/index.html) and click OK in the certification confirmation.
+* Browse to the OpenDLP interface at https://<OpenDLP IP>/OpenDLP/index.html and click OK in the certification confirmation.
 
 ## Step 10
 
