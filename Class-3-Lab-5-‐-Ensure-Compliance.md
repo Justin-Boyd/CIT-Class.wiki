@@ -6,6 +6,6 @@
 
 # Task 2
 
-* PCI DSS
-* CCPA
-* GDPR
+* Data loss prevention
+* social, encrypted
+* supervisory
